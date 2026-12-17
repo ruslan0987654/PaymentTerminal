@@ -1,0 +1,59 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Npgsql" Version="8.0.6" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="Database\*.sql" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="appsettings.example.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="appsettings.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="Forms\AddCardForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\AddCardForm.Designer.cs"><DependentUpon>AddCardForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Forms\AddCardForm.resx"><DependentUpon>AddCardForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Update="Forms\LoginForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\LoginForm.Designer.cs"><DependentUpon>LoginForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Forms\LoginForm.resx"><DependentUpon>LoginForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Update="Forms\MainForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\MainForm.Designer.cs"><DependentUpon>MainForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Forms\MainForm.resx"><DependentUpon>MainForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Update="Forms\PaymentForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\PaymentForm.Designer.cs"><DependentUpon>PaymentForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Forms\PaymentForm.resx"><DependentUpon>PaymentForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Update="Forms\ReceiptForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\ReceiptForm.Designer.cs"><DependentUpon>ReceiptForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Forms\ReceiptForm.resx"><DependentUpon>ReceiptForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Update="Forms\RegisterForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\RegisterForm.Designer.cs"><DependentUpon>RegisterForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Forms\RegisterForm.resx"><DependentUpon>RegisterForm.cs</DependentUpon></EmbeddedResource>
+    <Compile Update="Pages\CardTile.cs"><SubType>UserControl</SubType></Compile>
+    <Compile Update="Pages\CardTile.Designer.cs"><DependentUpon>CardTile.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Pages\CardTile.resx"><DependentUpon>CardTile.cs</DependentUpon></EmbeddedResource>
+    <Compile Update="Pages\CardsPage.cs"><SubType>UserControl</SubType></Compile>
+    <Compile Update="Pages\CardsPage.Designer.cs"><DependentUpon>CardsPage.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Pages\CardsPage.resx"><DependentUpon>CardsPage.cs</DependentUpon></EmbeddedResource>
+    <Compile Update="Pages\CategoryPage.cs"><SubType>UserControl</SubType></Compile>
+    <Compile Update="Pages\CategoryPage.Designer.cs"><DependentUpon>CategoryPage.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Pages\CategoryPage.resx"><DependentUpon>CategoryPage.cs</DependentUpon></EmbeddedResource>
+    <Compile Update="Pages\HistoryPage.cs"><SubType>UserControl</SubType></Compile>
+    <Compile Update="Pages\HistoryPage.Designer.cs"><DependentUpon>HistoryPage.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Pages\HistoryPage.resx"><DependentUpon>HistoryPage.cs</DependentUpon></EmbeddedResource>
+    <Compile Update="Pages\HomePage.cs"><SubType>UserControl</SubType></Compile>
+    <Compile Update="Pages\HomePage.Designer.cs"><DependentUpon>HomePage.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Pages\HomePage.resx"><DependentUpon>HomePage.cs</DependentUpon></EmbeddedResource>
+    <Compile Update="Pages\ProfilePage.cs"><SubType>UserControl</SubType></Compile>
+    <Compile Update="Pages\ProfilePage.Designer.cs"><DependentUpon>ProfilePage.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Pages\ProfilePage.resx"><DependentUpon>ProfilePage.cs</DependentUpon></EmbeddedResource>
+    <Compile Update="Pages\ServiceTile.cs"><SubType>UserControl</SubType></Compile>
+    <Compile Update="Pages\ServiceTile.Designer.cs"><DependentUpon>ServiceTile.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Pages\ServiceTile.resx"><DependentUpon>ServiceTile.cs</DependentUpon></EmbeddedResource>
+  </ItemGroup>
+</Project>
